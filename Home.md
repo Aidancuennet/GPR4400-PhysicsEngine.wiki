@@ -100,6 +100,10 @@ here is an example of this phenomon in action in code :
  it sets the center of c1 to be at the contact point between c1 and c2 and sets the center of c2 to be at the contact point between c1 and c2.
  it then scales down both objects by their respective radii, so that they move in opposite directions.
 
+
+![intersect (2)](https://user-images.githubusercontent.com/71376109/179166791-0a73f61d-75af-4962-80a6-a8aed39eef07.png)
+
+
 ### **Resolve intersect**
 
 
@@ -127,6 +131,10 @@ here is an example of this phenomon in action in code :
 				`c2.center, ContactPoint(c1, c2)).y * v2g * -c2.R;`
 
 in both the instances during the impact and after the impact here the resolve intersect function will keep calculating the contact points to make sure the objects are still in the midst of an intersection thus van trigger the intersect function above.
+
+
+![resolve intersect (2)](https://user-images.githubusercontent.com/71376109/179166884-a1051894-5bdc-41df-b7b8-44fb9c847f32.png)
+
 
 
 ***
